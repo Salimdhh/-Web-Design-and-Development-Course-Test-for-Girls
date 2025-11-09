@@ -1,0 +1,201 @@
+body
+{
+    font-family: 'El Messiri', 'sans-serif';
+    padding: 0;
+    margin: 0;
+    background-color: #f4f4f4;
+    direction: rtl;
+}
+
+/* رأس الصفحة */
+header {
+  background: #009688;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 40px;
+  margin: 2px;
+  font-weight: 700;
+}
+
+/* القائمة العلوية */
+nav {
+  background-color: #00695c;
+  padding: 10px 0;
+}
+
+ul li{
+    display: inline;
+    border: 1px solid #d4af37;
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin: 0px 5px;
+}
+
+ul li:hover{
+    border: 1px solid white;
+    padding: 7px 14px;
+    border-radius: 10px;
+    background-color: #009688;
+}
+
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #d4af37;
+}
+
+
+/* الأقسام */
+
+#showcase, #newsletter {
+  
+  background: white;
+  padding: 30px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.10);
+}
+
+#showcase{
+    background-image: url(img/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 300px;
+}
+
+#showcase .container{
+    text-align: center;
+}
+
+#showcase .container p{
+    font-size: 24px;
+    color: black;
+}
+
+#newsletter {
+  background-color: #009688;
+}
+section h2 {
+  color: #00695c;
+  border-bottom: 2px solid #d4af37;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+input{
+    padding: 12px 25px;
+    border-radius: 6px;
+
+}
+
+
+/* الأزرار */
+.button{
+  background-color: #009688;
+  border: 1px solid #ffffff;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover, .btn:hover {
+    background-color: #00695c;
+    border: none;
+}
+
+#boxes{
+    margin: 60px 0px;
+}
+
+.box{
+    float: right;
+    width: 30%;
+    background-color: #fff;
+    border: 1px solid #009688;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px 10px;
+    text-shadow: 10px 12px 40px #009688;
+    text-align: center;
+    
+}
+
+
+.box h3 {
+  color: #009688;
+  margin-bottom: 10px;
+}
+
+.box p {
+  font-size: 16px;
+  color: #555;
+}
+
+
+
+/* التذييل */
+footer {
+  clear: both;
+  background-color: #00695c;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+/* نمط متجاوب */
+@media screen and (max-width: 580px) {
+        body{
+        width: 100%;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    ul li{
+        display: block;
+        border: 1px solid #ffffff;
+        border-radius: 10px;
+        margin: 10px;
+    }
+
+  #showcase .container p{
+    color: #ffffff;
+  }
+
+    .box{
+        text-align: center;
+        width: 90%;
+        margin: 10px 10px;
+        background-color: #009688;
+    }
+    .box h3 {
+      color: black;
+      margin-bottom: 10px;
+    }
+
+    .box p {
+    font-size: 16px;
+    color: #ffffff;
+    }
+
+}
